@@ -30,9 +30,9 @@ as *Nonmatching C* (same behavior, proven by the oracle). See
 <!-- progress:start -->
 | Metric (measured by `tools/tracking.py`) | Progress | % | Count |
 |---|---|---|---|
-| Game code decompiled to readable C/C++ (by bytes) | `░░░░░░░░░░░░░░░░░░░░` | **0.16 %** | 28 of 16,234 functions |
-| Game code verified against the original (by bytes) | `░░░░░░░░░░░░░░░░░░░░` | **0.04 %** | 11 functions |
-| Game functions with a confirmed name | `░░░░░░░░░░░░░░░░░░░░` | 0.23 % | 38 of 16,234 |
+| Game code decompiled to readable C/C++ (by bytes) | `███████████████████▉` | **99.9 %** | 15822 of 15,886 functions |
+| Game code verified against the original (by bytes) | `█████▏░░░░░░░░░░░░░░` | **26.1 %** | 4735 functions |
+| Game functions with a confirmed name | `███████████████████▍` | 97.1 % | 15419 of 15,886 |
 | DXUT functions replaced by the port | `░░░░░░░░░░░░░░░░░░░░` | 0.00 % | 0 of 20 identified |
 
 Functions in the executable: 16,720. CRT, DXUT, import thunks and exception funclets are not part of the game-code total.
@@ -49,14 +49,14 @@ Per-phase status, including the estimates we cannot measure, is in [PROGRESS.md]
 | # | Phase | Progress | % | M/E | Basis |
 |---|---|---|---|---|---|
 | 0 | Binary analysis and mapping | `██████░░░░░░░░░░░░░░` | 30.0 % | E | headers, imports, DRM layout, full boot path (WinMain, DXUT, game init, CApp), file system and path table mapped; most subsystems not mapped |
-| 1 | Function inventory and library identification | `███████░░░░░░░░░░░░░` | 35.0 % | E | inventory cross-checked with BinViz (+1,313 functions in two rounds); 296 CRT (FID), 20 DXUT and 8 zlib identified; other static libraries not separated |
-| 2 | Subsystem map (strings, vtables, RTTI) | `█▊░░░░░░░░░░░░░░░░░░` | 9.00 % | E | boot, game object, audio, options, saves, CApp, text scripts, file path table, file classes and .glg reader located |
+| 1 | Function inventory and library identification | `██████████████░░░░░░` | 70.0 % | E | SecuROM stubs and pieces folded into their functions; 585 C runtime and 121 exception entries identified; DXUT, CRI, zlib and RenderWare-style code named in the map |
+| 2 | Subsystem map (strings, vtables, RTTI) | `███████████████░░░░░` | 75.0 % | E | every function assigned to one of 33 modules; about 11,000 of 11,900 named, 739 classes and 5,700 fields recovered, each range checked by a second reader |
 | 3 | Catalog of original limits (docs/LIMITS.md) | `█▏░░░░░░░░░░░░░░░░░░` | 6.00 % | E | 4 limits, 1 bug and 5 fixed buffers found so far |
 | 4 | Build skeleton x86 + x64 (CMake), boot with stubs | `░░░░░░░░░░░░░░░░░░░░` | 0.00 % | E | not started |
 | 5 | Game data setup from installed folder or ISO | `░░░░░░░░░░░░░░░░░░░░` | 0.00 % | E | not started |
-| 6 | Differential test harness (the oracle) | `███████████░░░░░░░░░` | 55.0 % | E | loader, import traps, runner, live-input rule, thiscall calls, callee stubs and fake vtables work; 11 functions verified; generic side-effect diff missing |
-| 7 | Decompilation: game code readable | `░░░░░░░░░░░░░░░░░░░░` | 0.16 % | M | measured by bytes of game code |
-| 8 | Decompilation: game code verified | `░░░░░░░░░░░░░░░░░░░░` | 0.04 % | M | measured by bytes of game code |
+| 6 | Differential test harness (the oracle) | `█████████████████░░░` | 85.0 % | E | automatic oracle needs no hand-written test: runs both versions from the same random state; float tolerance and unreachable inputs are its known gaps |
+| 7 | Decompilation: game code readable | `███████████████████▉` | 99.9 % | M | measured by bytes of game code |
+| 8 | Decompilation: game code verified | `█████▏░░░░░░░░░░░░░░` | 26.1 % | M | measured by bytes of game code |
 | 9 | Original mod support (docs/MODS.md) | `█▏░░░░░░░░░░░░░░░░░░` | 6.00 % | E | plan written; 1 of 18 plugin features located; file hook point and plain-text fallback found; nothing implemented |
 | 10 | Improvements: widescreen, FPS, XInput, modern renderer | `░░░░░░░░░░░░░░░░░░░░` | 0.00 % | E | not started |
 

@@ -1,11 +1,11 @@
 phase	kind	pct	how
 Binary analysis and mapping	E	30	headers, imports, DRM layout, full boot path (WinMain, DXUT, game init, CApp), file system and path table mapped; most subsystems not mapped
-Function inventory and library identification	E	35	inventory cross-checked with BinViz (+1,313 functions in two rounds); 296 CRT (FID), 20 DXUT and 8 zlib identified; other static libraries not separated
-Subsystem map (strings, vtables, RTTI)	E	9	boot, game object, audio, options, saves, CApp, text scripts, file path table, file classes and .glg reader located
+Function inventory and library identification	E	70	SecuROM stubs and pieces folded into their functions; 585 C runtime and 121 exception entries identified; DXUT, CRI, zlib and RenderWare-style code named in the map
+Subsystem map (strings, vtables, RTTI)	E	75	every function assigned to one of 33 modules; about 11,000 of 11,900 named, 739 classes and 5,700 fields recovered, each range checked by a second reader
 Catalog of original limits (docs/LIMITS.md)	E	6	4 limits, 1 bug and 5 fixed buffers found so far
 Build skeleton x86 + x64 (CMake), boot with stubs	E	0	not started
 Game data setup from installed folder or ISO	E	0	not started
-Differential test harness (the oracle)	E	55	loader, import traps, runner, live-input rule, thiscall calls, callee stubs and fake vtables work; 11 functions verified; generic side-effect diff missing
+Differential test harness (the oracle)	E	85	automatic oracle needs no hand-written test: runs both versions from the same random state; float tolerance and unreachable inputs are its known gaps
 Decompilation: game code readable	M	decomp	measured by bytes of game code
 Decompilation: game code verified	M	verified	measured by bytes of game code
 Original mod support (docs/MODS.md)	E	6	plan written; 1 of 18 plugin features located; file hook point and plain-text fallback found; nothing implemented

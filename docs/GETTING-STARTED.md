@@ -100,6 +100,38 @@ python tools\tracking.py report
 Then compare `OUTPUT\draft.c` with `decomp/core/WinMain.cpp` to see what
 "decompiling" means here: same logic, real names, mistakes fixed, uncertainties marked.
 
+### On Linux
+Everything above also works on Linux, oracle included. Instead of MSVC, the
+oracle is built with [Zig](https://ziglang.org/download/) (0.13 or newer; its
+bundled Clang + MinGW headers target 32-bit Windows) and run under Wine.
+
+- Python 3.12+ with `pefile` and `capstone`, Ghidra 12.1.x, a 64-bit JDK 21+
+- `zig` and a `wine` that runs 32-bit programs (a system Wine, or Proton's
+  `files/bin/wine`). Point to them with `ZIG=` and `WINE=` if they are not on `PATH`.
+
+```bash
+# 1. Put the unprotected exe at ORIGINAL/Manhunt2_nosecu.exe and check its hash
+sha1sum ORIGINAL/Manhunt2_nosecu.exe
+#    expected: 9a7053ada233b3aeb2433509dbeba9c45b086cbc
+
+# 2. Import and analyze it in Ghidra, dump the inventory to OUTPUT/inventory
+GHIDRA_HOME=/path/to/ghidra_12.1.x_PUBLIC OUTPUT/tools/ghidra.sh --import
+
+# 3-4. Same scripts as on Windows
+echo 0x6155c0 > OUTPUT/list.txt
+OUTPUT/tools/ghidra.sh DecompileList.java OUTPUT/list.txt OUTPUT/draft.c
+OUTPUT/tools/ghidra.sh CallTree.java 0x6155c0 2 OUTPUT/tree.txt
+
+# 5. Progress, and the oracle (build + run all tests, or a filter)
+python3 tools/tracking.py report
+tests/oracle/build.sh
+tests/oracle/build.sh AlignUp64
+```
+
+The oracle runs in its own Wine prefix (`build/oracle/wineprefix`), never your
+default one. Same sources, same tests, same pass rule as `build.ps1`: every
+test must report zero divergences.
+
 ## 5. Where you can help without writing code
 
 - **Identify functions**: if you recognize what a function does (from strings,

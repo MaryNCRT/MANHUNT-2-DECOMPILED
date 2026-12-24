@@ -74,3 +74,4 @@ Thumbs.db
 
 # ---- Community repos, read-only reference ----
 REFERENCE/
+__pycache__/
