@@ -11,10 +11,17 @@
 #include <windows.h>
 
 // Makes SizeOfImage cover the original's 0x7D9000 bytes. Uninitialized, so
-// the file stays small.
+// the file stays small. (GCC/Clang put it in .bss on their own; build.sh.)
+#ifdef _MSC_VER
 #pragma bss_seg(".reserve")
-static char g_reserve[0x7E0000];
+#define RESERVE_KEEP
+#else
+#define RESERVE_KEEP __attribute__((used))  // Clang/GCC drop it otherwise
+#endif
+RESERVE_KEEP static char g_reserve[0x7E0000];
+#ifdef _MSC_VER
 #pragma bss_seg()
+#endif
 
 extern "C" void __stdcall HostEntry()
 {

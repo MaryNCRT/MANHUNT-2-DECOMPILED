@@ -1,0 +1,744 @@
+class	base	size	module	vtable	note
+FxPrim_c	-	10	fx	0063927C	last base field C
+CGraphPath	-	28	ai	0063BC8C	RTTI; array 006DE0F0, count 006DE0E8
+modAI_Debug	cDBG_Debug	?	ai	0063BD84	
+modAI_Memory	aGEN_Memory	?	ai	0063BDA4	
+aAI_CommsInstructions	-	58	ai	0063BDB4	base part; derived fields start at 58
+CGunPerception	-	1C	weapons	0063BDC8	stack frame of 7AD770; at +18 of CItemPerception
+CItemPerception	-	18	weapons	0063BDD0	stack frame of 7AD770; embeds CGunPerception at +18
+aAI_EntityInterface	.?AV?$CFlags@W4aAI_EntityInterfaceFlags@@@@	C	ai	0063BDDC	30 virtual slots, flags at +4
+cAI_CommsModule	aAI_CommsInstructions	6C	ai	0063BF04	fields to 68; size not from new
+cAI_CommsPrefix	aAI_CommsInstructions	60	ai	0063BF14	fields to 5C; size not from new
+cAI_EntityGame	aAI_EntityInterface	10	ai	0063BF2C	RTTI; size from factory allocation
+cAI_EntityPlayer	aAI_EntityInterface	8C	ai	0063BFAC	RTTI; size from factory allocation
+aAI_PerformTask	-	28	ai	0063CEA4	base of three task performers
+cAI_PerformTaskAction	aAI_PerformTask	2C	ai	0063CEF4	new(0x2C) at 41C400
+cAI_PerformTaskAnim	aAI_PerformTask	2C	ai	0063CF20	new(0x2C) at 41C420
+cAI_PerformTaskAudio	aAI_PerformTask	2C	ai	0063CF4C	new(0x2C) at 41C440
+aAI_EntityIDArray	-	10	ai	0063D178	ids, capacity, count; 16 slots
+neo::PathSearch::Config	-	C	ai	0063D180	limits used by SearchLoop
+neo::PathSearch::ConfigDarkNodeSearch	neo::PathSearch::Config	24	ai	0063D198	constructor 43C5E0 on stack
+aAI_Controller	aAI_EntityIDArray	4E0	ai	0063D1B4	per-slot derived data starts at 4E0
+aAI_ControllerCombat	aAI_Controller	B08	ai	0063D234	derived fields begin at B08
+aAI_Coordinator	aAI_EntityIDArray	2D0	ai	0063D304	derived data starts at 2D0
+aAI_Objective	aAI_EntityIDArray	70	ai	0063D344	last base field 6C
+cAI_ControllerBoundary	aAI_Controller	630	ai	0063D3A4	RTTI; size from factory allocation
+cAI_ControllerCamp	aAI_Controller	534	ai	0063D3E4	RTTI; size from factory allocation
+cAI_ControllerCombatBlind	aAI_ControllerCombat	C04	ai	0063D444	RTTI; size from factory allocation
+cAI_ControllerCombatCover	aAI_ControllerCombat	B1C	ai	0063D4A4	RTTI; size from factory allocation
+cAI_ControllerCombatMelee	aAI_ControllerCombat	B10	ai	0063D524	RTTI; size from factory allocation
+cAI_ControllerCoverSeek	aAI_Controller	528	ai	0063D588	RTTI; size from factory allocation
+cAI_ControllerFollow	aAI_Controller	528	ai	0063D5C8	RTTI; size from factory allocation
+cAI_ControllerFollowThrough	aAI_Controller	574	ai	0063D60C	RTTI; size from factory allocation
+cAI_ControllerGoto	aAI_Controller	700	ai	0063D65C	RTTI; size from factory allocation
+cAI_ControllerGotoGunfire	aAI_Controller	618	ai	0063D6A0	RTTI; size from factory allocation
+cAI_ControllerGuard	aAI_Controller	688	ai	0063D6F0	RTTI; size from factory allocation
+cAI_ControllerHide	aAI_Controller	570	ai	0063D740	RTTI; size from factory allocation
+cAI_ControllerIdle	aAI_Controller	96C	ai	0063D7A4	RTTI; size from factory allocation
+cAI_ControllerOrbit	aAI_Controller	52C	ai	0063D7E4	RTTI; size from factory allocation
+cAI_ControllerSearch	aAI_Controller	684	ai	0063D844	RTTI; size from factory allocation
+cAI_ControllerStop	aAI_Controller	540	ai	0063D894	RTTI; size from factory allocation
+cAI_CoordinateBoundary	aAI_Coordinator	2D8	ai	0063D8D8	RTTI; size from factory allocation
+cAI_CoordinateGenericAction	aAI_Coordinator	324	ai	0063D918	RTTI; size from factory allocation
+cAI_CoordinateGenericCombat	aAI_Coordinator	2E8	ai	0063D95C	RTTI; size from factory allocation
+cAI_CoordinateGuard	aAI_Coordinator	A60	ai	0063D9E4	RTTI; size from factory allocation
+cAI_CoordinateIdle	aAI_Coordinator	898	ai	0063DA24	RTTI; size from factory allocation
+cAI_CoordinateInvestigate	aAI_Coordinator	38C	ai	0063DA74	RTTI; size from factory allocation
+cAI_CoordinateKillEnemy	aAI_Coordinator	3E4	ai	0063DAC8	RTTI; size from factory allocation
+cAI_CoordinateSearch	aAI_Coordinator	344	ai	0063DB14	RTTI; size from factory allocation
+cAI_ObjectiveBeBuddy	aAI_Objective	120	ai	0063DB6C	RTTI; size from factory allocation
+cAI_ObjectiveHuntEnemy	aAI_Objective	2BC	ai	0063DBE4	RTTI; size from factory allocation
+cAI_ObjectiveIdle	aAI_Objective	78	ai	0063DC34	RTTI; size from factory allocation
+cAI_ObjectiveScriptedAction	aAI_Objective	104	ai	0063DC84	RTTI; size from factory allocation
+cAI_Pack	aAI_EntityIDArray	1DC	ai	0063DCD0	new(0x1DC) at 41C3E0; 48 members
+cAI_Subpack	aAI_EntityIDArray	584	ai	0063DCE4	new(0x584) at 41C500; 16 members, 20 goals
+CCombatRepeats	-	C	ai	0063DD14	in CMeleeTraits at 4; int at 8
+CMeleeTraits	-	180	ai	0063DD1C	33 entries at 6E7B80; dtor 635910
+CPedAct	-	10	ped	0063E1F8	abstract act; slots Update Stop IsSameAs GiveTo Start
+CNavPoint	CVector	1C	ai	0063E214	destination: position plus optional target
+CPedActIntercept	CPedActGoto	68	ped	0063E21C	new(0x68) at 474900
+CPedActController	CPedAct	58	ai	0063E250	new(58) in CAutoPed ctor, CAutoPed+F40
+CPedActPatrol	CPedAct	4C	ai	0063E26C	new(0x4C) at 474F70
+CPedActIdle	CPedAct	20	ai	0063E28C	act type 0
+CPedActUse	CPedAct	20	ai	0063E2AC	new 0x20 in lazy getter 4750B0
+CPedActGo	CPedAct	7C	ped	0063E2CC	ctor 474B60 writes through +70
+CPedActBlindMeleeCombat	CPedAct	50	ai	0063E2F4	new(0x50) at 474DA0
+CPedActBlindGunCombat	CPedAct	7C	ai	0063E314	new(0x7C) at 474DF0
+CPedActGroupNav	CPedAct	34	ai	0063E344	act type 6
+CPedActFindSpace	CPedAct	94	ai	0063E364	act type 9
+CPedActGoto	CPedAct	68	ped	0063E388	new(0x68) at 474860
+CPedActOrbit	CPedAct	30	ped	0063E3CC	new(0x30) at 4749C0
+CPedActEvade	CPedActGo	90	ped	0063E434	new(0x90) at 474960
+CPedActCoverSeek	CPedAct	98	ped	0063E4B0	new(0x98) at 474770
+CPedActCoverExit	CPedAct	8C	ped	0063E4E8	act type probably 18
+CPedActHide	CPedAct	A4	ped	0063E510	new(0xA4) at 474810
+CPedActGunCoverCombat	CPedAct	100	ped	0063E538	new(0x100) at 4745B0
+CPedActPeek	CPedAct	E4	ai	0063E564	act type 1A
+CPedActMeleeCombat	CPedAct	CC	ai	0063E598	new 0xcc in lazy getter 474A30
+CCompDriver	-	30	animation	006592A0	RTTI; derived fields start at 0x30
+CFormationPoint	-	48	ai	0065932C	array stride in CFormationController
+CFormationController	-	3E4	ai	00659334	embedded in CSquad at 0x14; last field 0x3E0
+CMotion	-	?	ai	0065934C	
+CNavLine	-	40	ai	0065935C	stride of three embedded lines
+CPedMotion	CMotion	B0	ai	00659374	operator new(0xB0); CAutoPed+0xF48
+CMobileNavPoint	CNavPoint	2C	ai	0065939C	stride of embedded points
+CNavigation	-	330	ai	006593C8	next member of CNavTactics starts at 0x330
+CNavTactics	CNavigation	458	ai	00659434	operator new(0x458); CAutoPed+0xF44
+CSquadController	-	6C	ai	0065947C	operator new(0x6C); CAutoPed+0xF5C
+CSquad	-	468	ai	00659484	operator new(0x468)
+CPedSpace	-	2F8	ai	006594D4	operator new(0x2F8); CAutoPed+0xF58
+CMeleeCombatPerception	-	BC	ai	006594EC	embedded at 0x4C, next member at 0x108
+CSenses	-	10	ai	006594FC	operator new(0x10) in CHunter ctor
+CAnimBlendAssociation	-	40	animation	00659520	RTTI exists; linked list, flags at 2E
+CEntityAnim	-	44	animation	00659670	new(0x44) in 4E6750; entity+C4
+neo::CriAudioStream	-	C	sound	0065AA14	base, string name at +4
+neo::CriAdxStream	neo::CriAudioStream	274	sound	0065AA68	new(0x274); FMOD stream
+neo::CriAixStream	neo::CriAudioStream	24	sound	0065AABC	new(0x24); multi-track FMOD stream
+neo::BufferedSoundWii	neo::CriAudioStream	154	sound	0065B6D4	new 0x154 in cSpeechManager ctor
+ISectorReadable	-	?	file	0065B704	
+SimpleSectorReadable	ISectorReadable	118	file	0065B71C	
+CColData	-	3C	collision	0065B750	
+CCharColData	CColData	40	collision	0065B760	
+Platform	-	?	platform	0065B7F8	
+CPCPlatform	Platform	?	platform	0065B824	statics 79E718 and 79E70C, C apart
+CEntityLightTypeData	CTypeData	19C	entity	0065B95C	
+CSlideDoorTypeData	CTypeData	184	entity	0065B974	
+CShotEntityTypeData	CTypeData	17C	entity	0065B98C	
+CPedHeadTypeData	CTypeData	1E0	entity	0065BBD8	
+CLeaderTypeData	CHunterTypeData	141C	entity	0065BBF0	
+CCollectableTypeData	CUseableTypeData	30C	entity	0065BC08	
+CPhysicsTypeData	-	58	physics	0065BC20	
+CShotEntity	CEntity	1E0	entity	0065BC2C	new 0x1e0, ctor 4E0870
+CLeader	CHunter	105C	ai	0065BCF4	new 0x105c in 4E12A0
+CEntity	-	1B8	entity	0065C074	derived fields start at 1b8
+COddEntity	CEntity	1BC	entity	0065C374	new 0x1bc, ctor 4ED1E0
+CWeaponTypeData	-	28	weapons	0065C3F0	four strings
+CEntitySoundData	-	10	entity	0065C400	size from allocation in CreateEntitySoundData
+CTypeData	-	17C	entity	0065C40C	
+CAmmoWeaponTypeData	CWeaponTypeData	CC	weapons	0065D13C	new(CC)
+CShotTypeData	-	BC	weapons	0065D3B4	allocation size in CreateTypeData
+CPedSoundData	CEntitySoundData	10	entity	0065D89C	
+CUseableTypeData	CTypeData	1F4	entity	0065E6D8	
+CMeleeWeaponTypeData	CWeaponTypeData	EC	weapons	0065E6F0	new(EC)
+CCharacterPhysTypeData	CPhysicsTypeData	74	physics	0065E700	new size before ctor
+CDoorPhysTypeData	CPhysicsTypeData	74	physics	0065E70C	new size before ctor
+CHangingPhysTypeData	CDoorPhysTypeData	74	physics	0065E71C	new size before ctor
+CCharacterTypeData	CTypeData	?	entity	0065E728	last known field ends at 194
+CPedTypeData	CCharacterTypeData	13F8	entity	0065E744	extent from derived constructors
+CHunterTypeData	CPedTypeData	141C	entity	0065E75C	new size before ctor
+CWeaponCollectableTypeData	CCollectableTypeData	66C	weapons	0065E774	new size before ctor
+CPlayerTypeData	CAutoPedTypeData	158C	player	0065E78C	new size before ctor
+CCharacter	CEntity	21C	entity	0065E7B4	last own field 218, CPed starts 21C
+CHeadDriver	CCompDriver	60	animation	0065EAB0	operator new(0x60) in CPed ctor
+CPed	CCharacter	F3C	ped	0065EBBC	new(F3C) in 4E12A0; CAutoPed fields start F3C
+CAutoPed	CPed	1008	ped	0065F2BC	ctor 51E860; component pointers F40..F60
+CHunter	CAutoPed	104C	ai	0065F5AC	new 0x104c in 4E12A0
+CPedHead	CEntity	1D0	ped	0065F7D4	new 0x1d0
+CCameraData	CEntity	1C0	camera	0065F87C	new 0x1c0
+CCollectable	COddEntity	200	weapons	00660C4C	new 0x200
+CWeaponCollectable	CCollectable	274	weapons	00660D0C	new 0x274
+CConveyor	CEntity	1C0	entity	00660DB4	new 0x1c0
+CDoor	CUseable	2D0	entity	00660E7C	new 0x2d0
+CEntityLight	CEntity	26C	render	00661174	new 0x26c
+CLift	CEntity	1C8	entity	006611EC	new 0x1c8
+CMover	CEntity	214	entity	00661274	new 0x214
+CSlideDoor	CEntity	208	entity	006612F4	new 0x208
+CSwitch	CUseable	200	entity	00661374	new 0x200, no own fields
+CTrigger	CEntity	21C	entity	00661414	new 0x21c
+CUseable	CEntity	200	entity	006614EC	new 0x200
+neo::CEntitySound	CEntity	224	sound	0066175C	new 0x224
+neo::Cylinder	-	1C	math	006619BC	EnvironmentalExecution 0x1c8..0x1e3
+EnvironmentalExecution	CEntity	26C	ai	006619EC	new 0x26c
+neo::CHelicopter	CEntity	15E8	entity	00661B34	new 0x15e8
+neo::CShadowPlane	CEntity	1C4	render	00661C3C	new 0x1c4
+BufferedStream	-	4	file	00661CFC	vtable only
+MemoryBufferedStream	BufferedStream	10	file	00661D1C	new 0x10
+SingletonCompressedBufferedStream	BufferedStream	2050	file	00661D3C	z_stream 0x38 at 0x2018, global 6A0390
+CIniFileHandler	-	128	file	00661D5C	line at +8, last field +124
+CompressedMemoryStream	BufferedStream	1054	file	00661E20	z_stream 0x38 at 0x101c
+WindowsBufferedStream	BufferedStream	8	file	00661E48	new 8
+EyeLayerInset	LayerInset	24	frontend	00662F1C	random eye frame
+neo::Item	-	78	frontend	00663E14	alloc 78, array stride 78
+TvLayerInset	LayerInset	54	frontend	0066449C	TV noise and flash pictures
+ConfirmNewGamePage	neo::Page	288	frontend	006644BC	CONFIRMNEWGAME_PAGE
+LayeredBackground	neo::Item	19C	frontend	00664524	three layers of 0x44 from +80
+LayeredPage	neo::Page	2E0	frontend	00664674	alloc in CreatePage
+RandomOverlay	-	B8	frontend	00664734	five random sprites
+StartPageMH	LayeredPage	2E0	frontend	006647EC	alloc in CreatePage
+TexAnimator	-	38	frontend	0066483C	tiled texture animation
+neo::HudItem	-	54	hud	00664854	Radar alloc 54, no extra fields
+WeaponSwapper	neo::HudItem	94	hud	00664860	alloc in CreateItems
+neo::HealthBar	neo::HudItem	58	hud	00664894	alloc in CreateItems
+neo::PlayerHealthBar	neo::HealthBar	58	hud	006648EC	alloc in CreateItems
+neo::PlayerStaminaBar	neo::HudItem	54	hud	006648F8	alloc in CreateItems
+neo::ConfirmIngameQuitPage	neo::Page	27C	frontend	0066490C	INGAMECONFIRMQUIT_PAGE
+neo::ContextButtonDisplay	neo::HudItem	54	hud	0066496C	alloc in CreateItems
+neo::QuickTimeButtonsDisplay	neo::HudItem	54	hud	00664978	alloc in CreateItems
+neo::ControllerPage	LayeredPage	310	frontend	006649AC	alloc in CreatePage
+neo::ExecutionBox	neo::HudItem	B0	hud	00664A44	alloc in ExecutionFrame ctor
+neo::ExecutionFrame	neo::HudItem	DC	hud	00664A54	alloc in CreateItems
+neo::Text	neo::Item	78	frontend	00664A70	alloc in Create
+neo::FlexText	neo::Text	1E8	frontend	00664AA0	12 text parts of 1C bytes
+neo::AutoSave	neo::FlexText	1FC	frontend	00664AD8	alloc in Create
+neo::GoalFlexText	neo::FlexText	1E8	frontend	00664B14	alloc in Create
+neo::IngameMainPage	neo::Page	280	frontend	00664E74	alloc in CreatePage
+neo::InventorySelector	neo::HudItem	F8	hud	00664EFC	alloc in CreateItems
+neo::InvStatus	neo::HudItem	FC	hud	00664F0C	alloc in CreateItems
+neo::SaveAndRun	neo::Item	8C	frontend	00664F54	alloc in Create
+neo::Picture	neo::Item	8C	frontend	00664FC8	alloc in Create
+neo::KeyBinding	neo::Item	88	frontend	00665120	alloc in Create
+neo::Slider	neo::Item	90	frontend	00665178	alloc in Create
+neo::Switch	neo::Item	8C	frontend	006651C0	alloc in Create
+neo::SlotInfo	neo::Text	80	frontend	00665218	alloc in Create
+neo::Command	neo::Item	84	frontend	00665248	alloc in Create
+neo::LoadGame	neo::SaveAndRun	94	frontend	00665278	alloc in Create
+neo::DeleteGame	neo::SaveAndRun	8C	frontend	006652A8	alloc in Create
+neo::Save	neo::SaveAndRun	8C	frontend	006652D8	alloc in Create
+neo::LinkToPage	neo::Item	7C	frontend	00665308	alloc in Create
+neo::StartLink	neo::LinkToPage	80	frontend	00665338	alloc in Create
+neo::SliderBrightness	neo::Slider	BC	frontend	00665368	alloc in Create
+neo::ControllerSetup	neo::Switch	90	frontend	00665398	alloc in Create
+neo::MenuKeyboard	neo::Item	84	frontend	006653CC	alloc in Create
+neo::SingleListBox	neo::Item	8C	frontend	00665520	alloc in Create
+neo::LevelNameFlexText	neo::FlexText	1E8	frontend	00665558	alloc in Create
+CText	-	14	text	00665598	globals 75FC88 level, 75FC9C global
+neo::InfoPage	neo::Page	27C	frontend	006655E4	alloc in CreatePage
+neo::IngameBrightnessPage	neo::Page	27C	frontend	00665634	alloc in CreatePage
+neo::NewGameBrightnessPage	neo::Page	27C	frontend	00665684	alloc in CreatePage
+neo::StartLanguageSelectionPage	neo::Page	27C	frontend	006656D4	alloc in CreatePage
+neo::DefaultSettingsPage	LayeredPage	2E4	frontend	00665724	alloc in CreatePage
+neo::Page	-	27C	frontend	00665BE4	25 rows x 5 columns of items
+neo::Radar	neo::HudItem	54	hud	00665E94	alloc in CreateItems
+neo::SaveGamesPage	neo::Page	280	frontend	00665EBC	alloc in CreatePage
+neo::Episode	neo::Item	7C	frontend	00665F18	alloc in Create
+neo::SceneSelectionPage	LayeredPage	10A0	frontend	00666004	alloc in CreatePage
+modGEN_Memory	aGEN_Memory	30	memory	006671BC	global 75F724, two pools inside
+aGEN_Array	-	14	containers	006672A0	fields end at 14
+cGEN_CharArray	aGEN_Array	18	containers	006672AC	two inside cGEN_String
+cDBG_Debug	-	4	debug	006672B8	only a vtable
+aGEN_Memory	-	4	memory	006672C0	only a vtable
+CSubtitleText	CText	2C	text	0066736C	global 75FCB0
+CMhGlobalData	-	18	gamestate	00667378	global 7604AC, last field at 14
+CLoadSave	-	AD50	saves	006673C0	global 7605F0, last field AD4C
+CPeripherals	-	C	input	00667418	global 76B34C, last field at 8
+CPad	-	5E10	input	00667420	at 6AADEC; two PadState_t at 18 and 2F14
+CPadManager	-	5E14	input	00667428	global 6AADE8, CPad at 4
+CInventory	-	10	weapons	00667A84	last field at C; alloc by CCharacter
+FxEmitterBP_c	FxPrimBP_c	44	fx	00667A90	array stride 44
+FxEmitter_c	FxPrim_c	14	fx	00667AA8	operator new(14)
+FxInfo_c	-	8	fx	00667AF4	derived data starts at 8
+FxInfoEmRate_c	FxInfo_c	1C	fx	00667B0C	type 0x1001; array stride 1C
+FxInfoEmSize_c	FxInfo_c	1C	fx	00667B24	type 0x1004; array stride 1C
+FxInfoEmSpeed_c	FxInfo_c	1C	fx	00667B3C	type 0x1008
+FxInfoEmDir_c	FxInfo_c	1C	fx	00667B54	type 0x1010
+FxInfoEmAngle_c	FxInfo_c	1C	fx	00667B6C	type 0x1020
+FxInfoEmLife_c	FxInfo_c	1C	fx	00667B84	type 0x1040
+FxInfoEmPos_c	FxInfo_c	1C	fx	00667B9C	type 0x1080
+FxInfoNoise_c	FxInfo_c	1C	fx	00667BB4	type 0x2001
+FxInfoForce_c	FxInfo_c	1C	fx	00667BCC	type 0x2002
+FxInfoFriction_c	FxInfo_c	1C	fx	00667BE4	type 0x2004
+FxInfoAttractPt_c	FxInfo_c	1C	fx	00667BFC	type 0x2008
+FxInfoAttractLine_c	FxInfo_c	1C	fx	00667C14	type 0x2010
+FxInfoGroundCollide_c	FxInfo_c	1C	fx	00667C2C	type 0x2020; GetValue empty
+FxInfoWind_c	FxInfo_c	1C	fx	00667C44	type 0x2040
+FxInfoJitter_c	FxInfo_c	1C	fx	00667C5C	type 0x2080
+FxInfoColour_c	FxInfo_c	1C	fx	00667C74	type 0x4001
+FxInfoSize_c	FxInfo_c	1C	fx	00667C8C	type 0x4002
+FxInfoSpriteRect_c	FxInfo_c	1C	fx	00667CA4	type 0x4004
+FxInfoRotate_c	FxInfo_c	1C	fx	00667CBC	type 0x4008
+FxInfoRotateOffset_c	FxInfo_c	1C	fx	00667CD4	type 0x4200
+FxInfoTexCoords_c	FxInfo_c	1C	fx	00667CEC	type 0x4010
+FxInfoFlat_c	FxInfo_c	1C	fx	00667D04	type 0x4020
+FxInfoDir_c	FxInfo_c	1C	fx	00667D1C	type 0x4040
+FxInfoAnimTexture_c	FxInfo_c	1C	fx	00667D34	type 0x4080
+FxInfoColourRange_c	FxInfo_c	1C	fx	00667D4C	type 0x4100
+FxInterpInfo_c	-	10	fx	00667D64	derived adds values pointer at 10
+FxInterpInfoFloat_c	FxInterpInfo_c	14	fx	00667D74	embedded in infos at 8
+FxInterpInfoU255_c	FxInterpInfo_c	14	fx	00667D84	uint16/256 keys
+FxInterpInfo32_c	FxInterpInfo_c	14	fx	00667D94	int16/1000 keys
+FxInterpInfo255_c	FxInterpInfo_c	14	fx	00667DA4	int16/128 keys
+FxPrimBP_c	-	40	fx	006683D8	FxEmitterBP adds fields at 40
+neo::EntityFadeController	-	1C	render	006684D4	last field 18
+neo::CriDataStream	-	1C	streaming	00668524	array of four, stride 1C
+DataStreamManager	-	D0	streaming	0066852C	operator new(D0); pointer at 0078946C
+StreamedLevelSector	-	1C4	streaming	00668538	operator new(1C4); pointer 00789468 when not streaming
+StreamedLevelSectorCore	-	20	streaming	00668540	derived starts at 20
+StreamedLevelSectorManager	StreamedLevelSectorCore	3C	streaming	0066854C	operator new(3C); pointer at 00789464
+Neo::StreamedAnimation	-	2C	streaming	00668554	index stride 2C
+Neo::StreamedAnimationManager	-	AF4	streaming	00668568	operator new(AF4); pointer at 00789470
+CTextOverlay	-	6400	text	006686DC	distance between static overlays
+CScreenStringsOverlay	-	A08	text	006687D8	static at 006CCFB8
+CPointMassPhysics	-	6C	physics	00668834	last field 68; rigid adds from 6C
+CRigidBodyPhysics	CPointMassPhysics	C4	physics	00668894	operator new(C4) in 004DFD60
+CCharacterPhysics	CPointMassPhysics	D8	physics	00668904	allocated in 4DFD60
+CDoorPhysics	CRigidBodyPhysics	D0	physics	00668964	allocated in 4DFD60
+CHangingPhysics	CDoorPhysics	EC	physics	006689CC	allocated in 4DFD60
+GasPuddle	EnvironmentalExecution	280	weapons	00668E14	allocated in 5A0AD0
+CPlayer	CAutoPed	13AC	player	00668F3C	allocated in 4E12A0; global 00789490
+CCollectableResponder	-	60	weapons	00669A24	constructor fills to 5C; derived starts at 60
+CCollectableResponderInterface	CWeaponCollectable	280	weapons	00669A84	at least 27C; allocated in 4E12A0
+CThrowable	CCollectableResponder	64	weapons	00669B2C	allocation size
+MaterialAux::MaterialExtensionInfo	-	?	rwlib	0066AD00	at least 8
+MaterialAux::MaterialDualInfo	MaterialAux::MaterialExtensionInfo	14	rwlib	0066AD08	second texture and blend
+MaterialAux::MaterialUvAnimatorInfo	MaterialAux::MaterialExtensionInfo	C	rwlib	0066AD10	holds animator pointer
+MaterialMapper	-	14	collision	0066BCE4	world material to surface id
+DepthShadow	Shader	A0	shaders	0066BCFC	operator new in 60D5C0
+Lit_DualTexture	Shader	A8	shaders	0066BD54	operator new in 60D5C0
+Lit_EnvironmentMap	Shader	A4	shaders	0066BDB4	operator new in 60D5C0
+Lit_SingleTexture	Shader	A4	shaders	0066BE14	operator new in 60D5C0
+Lit_SingleTexture_UVAnim	Shader	A4	shaders	0066BE7C	operator new in 60D5C0
+Lit_TexReconfig	Unlit_SingleTexture	A4	shaders	0066BEC4	operator new in 60D5C0
+PostProcess	Shader	DC	shaders	0066BFC4	operator new in 60D5C0
+PostProcess2	Shader	CC	shaders	0066C024	operator new in 60D5C0
+ShadowRender	Shader	A8	shaders	0066C084	operator new in 60D5C0
+UnLit_32IndTexture	Shader	A4	shaders	0066C0DC	operator new in 60D5C0
+Unlit_NoTexture	Shader	A4	shaders	0066C134	operator new in 60D5C0
+Unlit_SingleTexture	Shader	A4	shaders	0066C18C	operator new in 60D5C0
+Unlit_SingleTexture_TexClamp	Shader	A8	shaders	0066C1F4	operator new in 60D5C0
+CEScriptManager	CPtrArray<CScriptVM*>	210	script	0066C5E8	pool 78FB10 of 70 blocks
+CSpecialEffect	-	10	fx	0066C944	derived fields start at 10
+CParticleEffect	CSpecialEffect	11C	fx	0066CA38	new(11C)
+CStreakEffect	CParticleEffect	11C	fx	0066CD78	new(11C)
+CTrailEffect	CParticleEffect	130	fx	0066CDBC	new(130)
+CShot	-	28	weapons	0066CF70	constructor writes to 24
+CProjectileShot	CShot	48	weapons	0066CFC0	constructor writes to 44
+CAreaShot	CShot	30	weapons	0066CFE8	constructor writes to 2C
+CWeapon	-	54	weapons	0066D024	new(54)
+CMeleeWeapon	CWeapon	74	weapons	0066D054	new(74)
+CAmmoWeapon	CWeapon	AC	weapons	0066D084	new(AC)
+CThrowingWeapon	CWeapon	58	weapons	0066D0BC	new(58)
+CThrowingWeaponTypeData	CWeaponTypeData	28	weapons	0066D0EC	new(28)
+CTripwireWeaponTypeData	CWeaponTypeData	28	weapons	0066D0FC	new(28)
+CAreaShotTypeData	CShotTypeData	C8	weapons	0066D10C	allocation size in CreateTypeData
+CProjectileShotTypeData	CShotTypeData	E4	weapons	0066D11C	allocation size in CreateTypeData
+Shader	-	?	shaders	0066D294	ID3DXEffect wrapper, A0 at least
+type_info	-	?	-	0066FF20	
+DXUTState_t	-	1D80	lib_other	-	DXUT state; singleton pointer 006DDBB8
+CGrowableArray_t	-	C	lib_other	-	DXUT template; data, size, capacity
+CD3D9Enumeration_t	-	64	lib_other	-	DXUT; singleton 006DDBD0
+CD3D10Enumeration_t	-	44	lib_other	-	DXUT; singleton 006DDBD4
+CD3D9EnumAdapterInfo_t	-	668	lib_other	-	allocated in 004122C0
+CD3D9EnumDeviceInfo_t	-	144	lib_other	-	allocated in 00411CF0
+CD3D9DeviceCombo_t	-	58	lib_other	-	allocated in 004115E0
+CD3D10EnumAdapterInfo_t	-	250	lib_other	-	allocated in 00411F20
+CD3D10EnumOutputInfo_t	-	74	lib_other	-	allocated in 004118F0
+CD3D10EnumDeviceInfo_t	-	8	lib_other	-	allocated in 0040FFA0
+CD3D10DeviceCombo_t	-	38	lib_other	-	allocated in 00411A20
+CDXUTTimer_t	-	28	lib_other	-	static global at 006DDC58
+ChunkHeader_t	-	20	file	-	resource chunk header, relocation tables
+Vec4_t	-	10	math	-	Vec3 plus w, 16 bytes
+ColLine_t	-	48	collision	-	line segment; stack object 0x48 in 00416420
+ColResult_t	-	54	collision	-	ctor 004DEB10; last cleared field at 0x50
+GraphNode_t	-	38	ai	-	array 006DE0EC, count 006DE0E4
+GraphConnection_t	-	10	ai	-	array per node; packed
+GraphByteList_t	-	5	ai	-	pointer plus count; embedded, unaligned in connection
+GraphArea_t	-	4C	ai	-	array 006DE104, count 006DE108
+AreaLink_t	-	8	ai	-	area to area link record
+GraphPathRequest_t	-	14	ai	-	A* limits and best node
+SortedArray_t	-	14	containers	-	sorted key/value pairs, 8 bytes each
+SearchQueue_t	-	14	containers	-	ring buffer of pointers
+List_t	-	10	containers	-	doubly linked; nodes 0xC: item, prev, next
+AiSearchSpot_t	-	14	ai	-	search spot found by graph flood fill
+AiEntity_t	-	2AC	ai	-	ctor 00423770; interface object at +14
+AICommsInstruction_t	-	14	ai	-	new(0x14) at 7AB040
+AIEntity_t	-	2AC	ai	-	new at 41BF20; AI side of entity, table 6E5B74
+AIEntityManager_t	-	3C0	ai	-	new(0x3C0) at 7B51D1, owner +78
+AIEntityEntry_t	-	20	ai	-	new(0x20) at 41F870, name then pointer
+AITask_t	-	20	ai	-	new(0x20) at 41BEE0
+AISpeechRequest_t	-	8C	ai	-	new(0x8C) at 41BF60, constructor 426240
+AITaskParams_t	-	6C	ai	-	new(0x6C) at 41C540, tagged data by type
+AIAnimData_t	-	10	ai	-	new(0x10) at 4249C0
+AIContactInfo_t	-	20	ai	-	new(0x20) at 41C520
+AIPerform_t	-	28	ai	-	new(0x28) at 41C480
+AISenses_t	-	10	ai	-	new(0x10) at 41C4C0
+AISight_t	-	424	ai	-	new(0x424) at 41C560, senses +8
+AIHearing_t	-	98	ai	-	new(0x98) at 41C300, senses +C
+AIIdleModule_t	-	1A4	ai	-	new(0x1A4) at 41C320
+AIIdentifiers_t	-	458	ai	-	singleton 6E5968; last array 434 has 9
+tGEN_SmallUsageMemory_cGEN_String	-	14	memory	0066719C	at 4 in modGEN_Memory
+cGEN_String	-	50	memory	-	stride in tGEN_SmallUsageMemory
+cAI_SoundManager_t	-	E24	ai	-	singleton 006E4B28; last field e20
+cAI_SoundRecord_t	-	30	ai	-	sound manager 1f0[2][32]
+cAI_InterestingSound_t	-	C	ai	-	sound manager 28, per sound type
+cAI_CommsManager_t	-	18	ai	-	singleton 006E5950
+cAI_IdentifierManager_t	-	458	ai	-	singleton 006E5968
+cAI_BanterManager_t	-	1AC	ai	-	singleton 006E5DC0; last field 1a8
+cAI_BanterPosition_t	-	14	ai	-	banter manager 4[8]
+cAI_BanterPair_t	-	10	ai	-	banter manager a8[16]
+cAI_Manager_t	-	E08	ai	-	singleton 006E5F78; last field e04
+cAI_Goal_t	-	C8	ai	-	new at 41C2E0
+cAI_SearchDetails_t	-	20	ai	-	manager 304 default, 324[8]
+cAI_PriorityRecord_t	-	C	ai	-	manager 240[16]
+cAI_Gesture_t	-	14	ai	-	manager 448[48], by identifier minus 6
+cAI_HelpRequest_t	-	38	ai	-	manager 850[8]
+cAI_RecentPosition_t	-	18	ai	-	manager a14[32]
+cAI_SeenEntity_t	-	14	ai	-	manager d1c[8]
+cAI_IdlePathNode_t	-	1C	ai	-	allocated at 432E00
+cAI_LeaderMemoryManager_t	-	4D0	ai	-	singleton 006E6D80; last field 4cc
+cAI_LeaderMemory_t	-	C8	ai	-	new at 46CF50
+cAI_EnemyMemory_t	-	100	ai	-	new at 7B5400, ctor 46CC60
+cAI_UniqueIdManager_t	-	804	ai	-	singleton 006E7250; last field 800
+cAI_PerformManager_t	-	28	ai	-	two sequences and three tasks
+cAI_PerformSequence_t	-	18	ai	-	new at 41BF00
+cAI_PerformTaskQueue_t	-	224	ai	-	new at 41C460
+cAI_PerformQueueEntry_t	-	10	ai	-	task queue 18[32]
+cAI_AnimPlayer_t	-	34	ai	-	new at 41BF40, performer at cAI_PerformTaskAnim+28
+cAI_AnimState_t	-	24	ai	-	embedded at cAI_AnimPlayer_t+8, ends before 2c
+cAI_FollowPath_t	-	?	ai	-	current and retired path plus nodes
+cLinkedList_t	-	10	containers	-	count, head, tail, current; nodes 0xc
+AISpeech_t	-	34	ai	-	new at 41C4E0; one speaker's speech state
+AISpeechSlot_t	-	10	ai	-	global array 6E7A60[4] of playing speech
+AIControllerSlot_t	-	40	ai	-	aAI_Controller+10[16], one per entity
+AINoticeRange_t	-	10	ai	-	aAI_Controller+410[5]
+AICombatSlot_t	-	5C	ai	-	aAI_ControllerCombat+4F0[16]
+AIBlindSlot_t	-	C	ai	-	cAI_ControllerCombatBlind+B08[16]
+AICoordinatorSlot_t	-	20	ai	-	aAI_Coordinator+10[16]
+AIControllerEntry_t	-	8	ai	-	aAI_Coordinator+228[16]
+AIBoundarySlot_t	-	14	ai	-	cAI_ControllerBoundary+4E0[16]
+AIFollowThroughSlot_t	-	8	ai	-	cAI_ControllerFollowThrough+4E0[16]; same in GotoGunfire
+AIGotoSlot_t	-	1C	ai	-	cAI_ControllerGoto+4E0[16]
+AICommand_t	-	6C	ai	-	new at 41C540; made by 46D670(type)
+AIMessage_t	-	8C	ai	-	new at 41BF60; made by 4902B0
+SearchSphere_t	-	28	math	-	constructor 43EA00
+cAI_ControllerSlot_t	-	40	ai	-	aAI_Controller+10[16]
+cAI_CoordinatorSlot_t	-	20	ai	-	aAI_Coordinator+10[16]
+cAI_CoordinatorController_t	-	8	ai	-	aAI_Coordinator+228[16]
+cAI_GunfireSlot_t	-	8	ai	-	ControllerGotoGunfire+4E0[16]
+cAI_GunfireNode_t	-	8	ai	-	ControllerGotoGunfire+594[16]
+cAI_GuardSlot_t	-	18	ai	-	ControllerGuard+4E0[16]
+cAI_HideSlot_t	-	8	ai	-	ControllerHide+4E0[16]
+cAI_IdleSlot_t	-	3C	ai	-	ControllerIdle+4E0[16]
+cAI_IdleDefinition_t	-	38	ai	-	copied to ControllerIdle+8A0
+cAI_SearchSlot_t	-	18	ai	-	ControllerSearch+4E0[16]
+cAI_GuardEnemy_t	-	60	ai	-	CoordinateGuard+30C[16]
+cAI_GuardMember_t	-	14	ai	-	CoordinateGuard+910[16]
+cAI_SearchNode_t	-	18	ai	-	new[] at 7C66D0
+cAI_NodeQueue_t	-	14	container	-	circular pointer queue, stack local
+cAI_Awareness_t	-	20	ai	-	new at 41C520; perception of one enemy
+cAI_GoalDefinition_t	-	C8	ai	-	new at 41C2E0; script goal
+cAI_EntityIdle_t	-	1A4	ai	-	new at 41C320; entity idle data
+AiRoutines_t	-	1A4	ai	-	new(0x1A4) at 41C320; entity routine list
+AiRoutine_t	-	38	ai	-	new(0x38) at 446B60; also embedded
+AiCommand_t	-	6C	ai	-	new(0x6C) at 41C540; type +4, args +8
+AiGoal_t	-	88	ai	-	new(0x88) at 41C2C0; type +38
+AiScriptGoalParams_t	-	?	ai	-	owner of lazily made command +B4
+AiSubpackEntry_t	-	8	ai	-	cAI_Pack +D8, 16 entries
+AiAreaAlarm_t	-	10	ai	-	cAI_Pack +15C, 8 entries
+AiSubpackMember_t	-	18	ai	-	cAI_Subpack +6C, 16 entries
+AiObjectiveSlot_t	-	28	ai	-	cAI_Subpack +1EC, 20 entries
+AiSenses_t	-	10	ai	-	new(0x10) at 41C4C0; at entity +20
+AiVision_t	-	424	ai	-	new(0x424) at 41C560
+AiVisionRecord_t	-	20	ai	-	AiVision_t +10, 32 entries
+AiHearing_t	-	98	ai	-	new(0x98) at 41C300
+AiKnownTarget_t	-	100	ai	-	new at 41C4A0, leader memory per enemy
+PedCondition_t	-	78	ped	-	new(0x78) in CAutoPed ctor; ped +F50
+CPedBodyAnim_t	-	200	animation	-	operator new(0x200) in CPed ctor; CPed+0x2BC
+CPedTorsoAnim_t	-	110	animation	-	operator new(0x110) in CPed ctor; CPed+0x2C0
+Singleton76DFBC_t	-	CDBC	animation	-	lazy singleton 0076DFBC; purpose not certain
+CCombat_t	-	200	ai	-	operator new(0x200); CAutoPed+0xF4C
+CNavNodeFinder_t	-	C4	ai	-	embedded in CNavigation at 4; last field 0xC0
+PedSpaceTriangle_t	-	20	collision	-	vector element stride
+CSphere_t	-	28	collision	-	vector element stride; operator new(0x28)
+CPedPerception_t	-	154	ai	-	operator new(0x154); CAutoPed+0xF54
+CRelativePerception_t	-	4C	ai	-	embedded at 0x108 of CPedPerception_t
+CVision_t	-	8C	ai	-	operator new(0x8C) in CSenses ctor
+CAnimBlendNode_t	-	7C	animation	-	node array stride
+CAnimBlendSequence_t	-	C	animation	-	array stride
+CAnimBlendHierarchy_t	-	34	animation	-	array stride
+CAnimBlendClumpData_t	-	14	animation	-	root blend data; last field 0xC
+CAnimBlendFrameData_t	-	24	animation	-	array stride
+CAnimGroup_t	-	818	animation	-	array stride
+cAudioManager	-	A754	sound	-	global 6EE908; GTA-style cAudioManager
+tSound	-	84	sound	-	queued sample; arrays inside cAudioManager
+tAudioEntity	-	2C	sound	-	230 slots at cAudioManager+64E8
+cAudioCollisionManager	-	3A8	sound	-	at cAudioManager+90F4; two arrays of 10
+tAudioCollision	-	2C	sound	-	entry of cAudioCollisionManager
+ScriptSoundQueue_t	-	298	sound	-	at cAudioManager+949C; 10 entries plus pending
+ScriptSound_t	-	3C	sound	-	entry of ScriptSoundQueue_t
+AnimSoundQueue_t	-	840	sound	-	at cAudioManager+978C; 30 entries plus pending
+AnimSound_t	-	44	sound	-	entry of AnimSoundQueue_t
+EnvSoundQueue_t	-	448	sound	-	at cAudioManager+9FCC; 20 entries plus pending
+EnvSound_t	-	34	sound	-	entry of EnvSoundQueue_t
+cDMAudio	-	1C	sound	-	global 696ED8; facade over 6EE908
+cMusicManager	-	120	sound	-	global 6FC1B8; size is minimum seen
+MusicSettings_t	-	3C	sound	-	at cMusicManager+D0, AmbientStreamManager_t+15F4
+AmbientStreamManager_t	-	1630	sound	-	static 6ECE98; 40 zones; minimum size
+AmbientZone_t	-	8C	sound	-	stride 0x8C at AmbientStreamManager_t+4
+cSampleManager	-	9B0	sound	-	global 6FC2E0; 64 channels; ends at 6FCC90
+tSampleInfo	-	4C	sound	-	bank table record, looked up by name hash
+ScriptedStream_t	-	6C	sound	-	new(0x6C) in 4C6D30
+VolumeFader_t	-	24	sound	-	new(0x24) before 4CD4F0
+cSpeechManager	-	342C	sound	-	new(0x342C); pointer 6FCC90
+tSpeechCharacter	-	FC	sound	-	24 at cSpeechManager+18
+tSpeechEffectPool	-	10	sound	-	3 at cSpeechManager+33DC
+LipsyncEntry_t	-	14	sound	-	std::vector element at cSpeechManager+3420
+AudioOutput_t	-	C	sound	-	new(0xC); pointer 6FC1A0
+StreamSoundPool_t	-	2408	sound	-	32 slots plus index and flag; minimum size
+StreamSoundSlot_t	-	120	sound	-	slot of StreamSoundPool_t
+StreamDirectory_t	-	8	sound	-	hash list from .DIR; at CriAdxStream+1C
+AgeVoice_t	-	8	sound	-	array at *6FFC64; driver voice handle
+SubtitleManager_t	-	?	text	-	pointer 6F9D70 to static 6C07B8
+Clock_t	-	?	core	-	statics 6ECE48..6ECE8C, no object
+CApp	-	?	core	-	state in 6EC990; no this pointer
+Vec4Table_F620	-	F620	lib_other	-	new(0xF620); shadow geometry; 2700 and 900 Vec4
+GameApp	-	50	platform	-	static 79E728; bool at 4C, next global 79E778
+ColArchetype_t	-	28	collision	-	
+ColSphere_t	-	28	collision	-	array stride
+ColSphereList_t	-	14	collision	-	
+ColLineList_t	-	C	collision	-	
+ColPointList_t	-	C	collision	-	
+ColBox_t	-	20	collision	-	copy with matrix is 24
+ColTriangle_t	-	20	collision	-	array stride
+ColMesh_t	-	1C	collision	-	
+ColCylinder_t	-	64	collision	-	array stride
+ColCylinderList_t	-	10	collision	-	
+ViewFrustum_t	-	98	render	-	last field ends at 98
+EntityList_t	-	18	containers	-	vector of CEntity* plus iterator
+EntityNameHash_t	-	1000	entity	-	static 757638; 256 vector buckets
+LinkedList_t	-	10	containers	-	
+LinkedListNode_t	-	C	containers	-	
+DamageLevel_t	-	10	entity	-	stride inside CTypeData
+CollectableEffect_t	-	54	fx	-	last known field at 50
+FloatRange_t	-	8	math	-	
+TextureAnim_t	-	1C	entity	-	
+TextureAnimLink_t	-	10	entity	-	
+CPedAimTwist_t	-	38	animation	-	CPed+F08, new(38)
+CPedPushback_t	-	20	ped	-	CPed+F10, new(20)
+CObstacleProbe_t	-	7C8	collision	-	embedded at CPed+72C
+AttackAnimMap_t	-	10	weapons	-	vector of anim and attack pairs
+BoneAxisMap_t	-	14	animation	-	global 758764
+HitZone_t	-	30	ped	-	ten per ped, CPed+2DC
+BoneNode_t	-	C0	animation	-	ctor 5C0900
+CEntityInstanceStore_t	-	804	level	-	global 758870: count, 0x80 entries of 0x10
+EntityInstance_t	-	10	level	-	saved instance record: padded name, position, quaternion
+ExecutionBloodFx_t	-	8	fx	-	inside CWeaponCollectable at 0x248
+CCameraZone_t	-	34	camera	-	new 0x34, pointer at CCameraData 0x1bc
+HeliDetector_t	-	C	entity	-	inside CHelicopter at 0x1b8
+HeliSearchlight_t	-	A8	entity	-	inside CHelicopter at 0x1c4
+HeliPoint_t	-	14	entity	-	new 0x14, script named flight point
+HeliPath_t	-	8	entity	-	new 8, array of point name Strings
+PtrList_t	-	10	containers	-	count, head, tail, cursor; in ControllerPage
+PtrListNode_t	-	C	containers	-	allocated in PushFront
+StringHashMap_t	-	100	containers	-	16 buckets of 0x10 (vector)
+vector_u16_t	-	10	containers	-	MSVC std::vector of 2 byte items
+vector_t	-	10	containers	-	MSVC std::vector, begin at 4
+String_t	-	8	containers	-	char*, uint16 length; 5FDE50/5FDB40
+LayeredBackgroundManager_t	-	9AC	frontend	-	static 0075E490, six backgrounds
+TvGlitch_t	-	30	frontend	-	random band driving a TexAnimator
+WeaponSwapperLayout_t	-	144	hud	-	pointer at 75F054, 8 lists from 84
+InvStatusLayout_t	-	44	hud	-	pointer 0075F050, STATUS.txt
+WeaponSlotColours_t	-	14	hud	-	static 0075B57C
+RadarIcon_t	-	80	hud	-	named script map icon, vector 0075D07C
+MapView_t	-	20	hud	-	static 0075CFF8
+KeyFrameAnim_t	-	18	animation	-	key vector with sorted flag
+KeyFrameAnimPlayer_t	-	C	animation	-	anim, time, evaluated KeyFrame_t at +8
+KeyFrame_t	-	14	animation	-	offset, scale, time
+BackgroundAnim_t	-	40	frontend	-	named list of picture frames
+BackgroundAnimManager_t	-	2C	frontend	-	static 0075EF14, ten anims
+PageEffectSettings_t	-	5C	frontend	-	text warp and overlay settings
+FrontendSettings_t	-	?	gamestate	-	pointer 007604B0
+tGEN_SmallUsageMemory_cDBG_DebugFile	-	14	memory	006671A4	at 18 in modGEN_Memory
+cDBG_DebugFile	-	1	debug	-	new[] stride 1, empty class
+MenuManager_t	-	5CC	frontend	-	global 75F110, GetInstance 562DF0
+MenuOption_t	-	18	frontend	-	50 inside MenuManager_t
+TextStyle_t	-	24	frontend	-	stack at 6A72E8, index 75F0EC
+FlexTextPart_t	-	1C	frontend	-	12 inside FlexText
+HudManager_t	-	6C	hud	-	global 75F058, GetInstance 41CD6C
+HudWeaponLayout_t	-	144	hud	-	pointer at 75F054
+InventorySlot_t	-	1C	hud	-	5 inside InventorySelector
+SlotColours_t	-	10	hud	-	global 75F0FC, 4 rgba
+DisplayMode_t	-	10	frontend	-	SingleListBox array stride
+Settings_t	-	128	gamestate	-	global 7604C8, settings file image
+SaveProfile_t	-	1582FC	saves	-	pointer 007604B0, whole save file
+LevelRecord_t	-	158	saves	-	128 inside SaveProfile_t
+SavedSlot_t	-	38	saves	-	6 inside LevelRecord_t
+SaveSlots_t	-	188	saves	-	CLoadSave +AD34
+SaveSlot_t	-	30	saves	-	8 inside SaveSlots_t
+TextTable_t	-	8	text	-	pointer and count, in CText
+TextKey_t	-	14	text	-	TKEY entry stride
+InputState_t	-	24	input	-	global 76BE7C
+KeyEvent_t	-	C	input	-	10 at 76BEA0, key FF ends
+PadSample_t	-	10	input	-	20 per block in PadState_t
+PlayerConfig_t	-	A90	input	-	global 0076E608; two 1B0 layouts at 730, minimum size
+WeaponClassConfig_t	-	C0	weapons	-	5 inside PlayerConfig_t
+ScreenInfo_t	-	34	render	-	global 75A928, last field at 30
+TextureManager_t	-	?	render	-	global 75BDB8, at least 3C8, three dictionaries first
+AISystem_t	-	4	ai	-	global 75F720, initialised flag
+cGEN_Timer_t	-	C	ai	-	stack object, three words
+Fx_t	-	?	fx	-	static wrapper object at 0076BF2C
+FxManager_t	-	B58	fx	-	global 0076BF38; A8 + 36*4C
+FxMemoryPool_t	-	4C	fx	-	36 pools from FxManager A8
+FxMemoryBlock_t	-	C	fx	-	operator new(C)
+FxSystemBP_t	-	20	fx	-	pool array stride 20
+FxSystem_t	-	8C	fx	-	operator new(8C)
+FxParticle_t	-	40	fx	-	8000 array, stride 40
+FxSphere_t	-	18	fx	-	operator new(18)
+FxFrustumInfo_t	-	68	fx	-	sphere 18 + 4 planes of 14; FxManager 34
+FxPlane_t	-	14	fx	-	stride 14, normal and distance
+FxPrtMult_t	-	1C	fx	-	seven floats
+FxRenderInfo_t	-	B8	fx	-	defaults set by 00575300, last field B4
+FxEmissionInfo_t	-	5C	fx	-	written by emission infos, last field 58
+FxInfoManager_t	-	14	fx	-	embedded in FxPrimBP_c at 2C
+ListItem_t	-	8	containers	-	intrusive links
+Matrix	-	40	math	-	row vectors, position in row 3
+Quat	-	10	math	-	x y z w
+Heap_t	-	1270	memory	-	calloc(1,1270); pointer at 0076CF00
+HeapBin_t	-	24	memory	-	128 bins from Heap 40, index size/16
+HeapBlock_t	-	10	memory	-	header before each allocation
+FixedPool_t	-	1C	memory	-	statics 77D680, 77E8D4, 788BC4, 78FB10, 6EB448
+SmallBlockPools_t	-	10	memory	-	Mem_Alloc(10) in 00580C30; pointer at 0076CEE8
+LinearArena_t	-	?	memory	-	pointer table at 0076D8B4
+CutsceneCamera_t	-	D8	camera	-	global 0077E640; last field D4
+CutsceneCamKey_t	-	34	camera	-	vector stride 34
+FloatKey_t	-	10	camera	-	vector stride 10, time and value
+StreamRequestQueue_t	-	14	streaming	-	embedded in DataStreamManager at 4
+StreamRequest_t	-	24	streaming	-	queue stride 24
+SectorInfo_t	-	118	streaming	-	array stride 118
+SectorEntityGroup_t	-	C	streaming	-	array stride C
+SectorEntity_t	-	78	streaming	-	array stride 78
+StreamedTexDict_t	-	1C	streaming	-	array stride 1C
+StreamedTexDictPool_t	-	10	streaming	-	array stride 10
+CInstanceData_t	-	18	file	-	parsed entity parameters; map at C
+InstanceValue_t	-	C	file	-	map node value: hash, type, data
+CInstanceDataWriter_t	-	4	file	-	holds pointer to write cursor
+FadedEntityRenderer_t	-	2C	render	-	static at 0076DCEC
+neo::PathSearch	-	40	ai	-	four vectors of 10 bytes
+AnimNameFilter_t	-	?	animation	-	first word points to name
+SleepHistory_t	-	A30	physics	-	pointer at CRigidBodyPhysics+C0
+PlayerCamera_t	-	?	camera	-	static 0076F240; at least 621
+FreeAim_t	-	108	hud	-	static 0076DE50
+MouseGesture_t	-	20C	input	-	pointer 0076DF58
+ExecutionTutorial_t	-	50	frontend	-	pointer 0076DF5C
+CameraShake_t	-	2C	camera	-	member CPlayer+10C4
+Noise_t	-	C	camera	-	statics 0076DF98, 0076DFA4, 0076DFB0
+NoiseOctave_t	-	10	camera	-	array element in Noise_t
+Bouquet_t	-	14	player	-	member CPlayer+1160
+BloodSplatConfig_t	-	CDBC	fx	-	pointer 0076DFBC
+QteGame_t	-	1F4	hud	-	static 0076DFD0
+ShuffleCounter_t	-	1C	gamestate	-	seven globals from 0077B418
+ExecutionData_t	-	B05E4	player	-	pointer 0077B4DC
+ExecutionPrompt_t	-	10	player	-	element of ExecutionData_t+4
+BloodEvent_t	-	20	player	-	element of ExecutionData_t+24F44
+CharDamage_t	-	12330	fx	-	pointer 0077E848
+CharDamageEntry_t	-	2E0	fx	-	100 in CharDamage_t
+CharDamageSplat_t	-	C	fx	-	60 in CharDamageEntry_t
+ScreenSplatPool_t	-	EB8	fx	-	static 0077D788, next object 0077E640; 100 entries of 24
+Camera_t	-	110	render	-	renderer camera
+Atomic_t	-	1C	rwlib	-	pool 77D680 of 400 blocks
+ScriptVM_t	-	4B0	script	-	new(4B8) at 5D2437, 5D2497
+ScriptEventQueue_t	-	1C	script	-	head of ScriptVM_t
+ScriptEvent_t	-	A8	script	-	new(A8); eight params plus links
+ScriptParam_t	-	14	script	-	type, three words, String_t
+GlassShard_t	-	80	fx	-	array stride 80
+CGlass_t	-	?	fx	-	static only; five panes at 78FBAC
+CClouds_t	-	?	fx	-	static only
+CDecals_t	-	?	fx	-	static only; array pointer 790118
+Decal_t	-	28	fx	-	130 entries, 1450 bytes
+DecalType_t	-	1C	fx	-	table 78FCA0
+CFogPatch_t	-	DC	fx	-	array 790148, count 790140
+CCoronas_t	-	?	fx	-	static only; array 791D00
+Corona_t	-	64	fx	-	96 entries at 791D00
+Particle_t	-	34	fx	-	new(34)
+EffectVertex_t	-	18	fx	-	quad is 60; position, colour, uv
+CEffectManager_t	-	?	fx	-	static lists 796010 to 796048
+CDebris_t	-	EC	fx	-	new(EC); flares, cases, arrows; max 50
+CVermin_t	-	?	fx	-	static only; crows and rats
+Crow_t	-	48	fx	-	six, pointer 7942BC
+Rat_t	-	78	fx	-	16 entries at 7942F0
+CRubbish_t	-	?	fx	-	static only; newspaper sheets
+RubbishSheet_t	-	54	fx	-	32 sheets at 7953D8
+CWeather_t	-	?	fx	-	static only, 796050 to 79626C
+RainDrop_t	-	3C	fx	-	stride in 5F7060, array 796270
+LightFlicker_t	-	1C	fx	-	constructor writes to 18
+FaceAnim_t	-	2C	animation	-	constructor writes to 28
+FaceAnimSlot_t	-	8	animation	-	inside FaceAnim_t at 8
+SearchLight_t	-	5C	entity	-	new(5C); map at 796E88
+LightCone_t	-	84	fx	-	new(84); map at 796F90
+LightConeConfig_t	-	28	fx	-	vector at 797090
+PtrHashMap_t	-	100	containers	-	16 buckets of 10
+LureTrajectory_t	-	618	hud	-	constructor writes to 61C
+Timer_t	-	8	platform	-	64-bit start tick
+CWeaponManager_t	-	?	weapons	-	static lists 797F88 to 797FC4
+CColourRamp_t	-	?	postfx	-	static only, 79AFF0 area
+CVideo_t	-	?	render	-	static only, 79BED0 area
+CIm_t	-	?	render	-	static immediate batch, 79D0E0
+ImVertex_t	-	18	render	-	position, colour, uv
+Mesh_t	-	?	render	-	header 94, parts of 2C
+ShaderManager_t	-	4C	shaders	-	singleton 79E538 (GetInstance 60D7D0); 14 slots
+BinkTexContext_t	-	28	platform	-	malloc 0x28; pointer 79E600
+BinkTextureSet_t	-	50	platform	-	malloc 0x50 plus tile pointers; pointer 79E604
+Rect2D_t	-	14	text	-	from 60EDD0 and 60EE60; subtitle bounds
+ColTriQuery_t	-	14	collision	-	stack block passed by 60EBE0 and 60ED90
+ColTriHit_t	-	38	collision	-	stack block given to triangle callback
+LinearRegionEntry_t	-	?	memory	-	entries in vector 79E598; 0xC bytes seen
+deflate_state	-	16B8	lib_other	-	zlib; at least 16B8, bi_valid at 16B4
+z_stream	-	38	lib_other	-	zlib; size check in inflateInit2_
+inflate_blocks_state	-	40	lib_other	-	zlib 1.1.4; ZALLOC 0x40
+inflate_codes_state	-	1C	lib_other	-	zlib 1.1.4; ZALLOC 0x1C
+internal_state_inflate	-	18	lib_other	-	zlib 1.1.4 inflate state
+std::exception	-	C	lib_other	0066FF00	size from CatchableType 6812C0
+std::bad_exception	std::exception	C	lib_other	006703AC	size from CatchableType 682DF0
+cAI_ActionPerformer_t	-	20	ai	-	new at 41C340, performer at cAI_PerformTaskAction+24
+LinkedListIterator_t	-	10	containers	-	stack object in 4E6210
+LayerInset	-	18	frontend	-	picture and UVs, base of both insets
+LoadingBar_t	-	10	frontend	-	global 75F0FC, 4 rgba LOADBAR colours
+PadState_t	-	2EFC	input	-	6AAE04 and 6ADD00, inside CPad
+InvSlotColour_t	-	18	hud	-	4 filled in InvStatus from 6C
+FxSortEntry_t	-	8	fx	-	array stride 8 in 0057BBA0
+StreamedTexDictManager_t	-	?	streaming	-	pointer at StreamedLevelSectorManager 30
+PositionHistory_t	-	3EC	physics	-	member SleepHistory_t+644; 50 entries of 14
+CollisionSample_t	-	1C	physics	-	50 in SleepHistory_t from +4, stride 20
+BloodSplatList_t	-	124	fx	-	180 in BloodSplatConfig_t; count then 9 BloodEvent_t
+PendingExecution_t	-	?	player	-	member CPlayer+12C4; at least 22
+Clump_t	-	1C	rwlib	-	pool 77E8D4 of 1000 blocks
+Hierarchy_t	-	18	animation	-	new 0x18 in 5C09A0; bones and keys
+HierarchyBone_t	-	8	animation	-	array stride
+HierarchyKey_t	-	20	animation	-	array stride; quat, translation
+Frame_t	-	C0	rwlib	-	pool 788BC4 of 3000 blocks
+Geometry_t	-	?	rwlib	-	reference counted
+MaterialList_t	-	?	rwlib	-	at least 8
+Material_t	-	C	rwlib	-	array stride
+MaterialAuxMap_t	-	40	rwlib	-	static 788C00; 4 vector buckets
+UvAnimator_t	-	4	rwlib	-	new 4 in 5BB960; holds data pointer
+UvAnimData_t	-	?	rwlib	-	at least 1C
+Light_t	-	2C	rwlib	-	new 0x2C in 52D040
+Texture_t	-	6C	rwlib	-	array stride at 79B038, 79BF78; ctor 5CA850
+TextureDictionary_t	-	?	rwlib	-	current at 007897B0
+World_t	-	?	rwlib	-	at least 44; loaded from BSP file
+WorldAreaNode_t	-	?	rwlib	-	node type 29A; at least 14
+BspPlaneNode_t	-	18	rwlib	-	negative first word means leaf
+WorldSector_t	-	?	rwlib	-	at least 54
+ModelList_t	-	10	entity	-	named clump list
+ModelEntry_t	-	28	entity	-	array stride
+EntityShadowManager	-	964	render	-	static 788218; last field at 960
+ShadowVolume_t	-	4C	render	-	10 at EntityShadowManager+204
+ShadowFader_t	-	18	render	-	10 at EntityShadowManager+54C
+MaterialType_t	-	2	collision	-	material id, 69 kinds
+MaterialManager_t	-	2B8	collision	-	ids and texture hashes
+LevelSettings_t	-	AC	level	-	static 789510; next global at 7895BC
+CameraPath_t	-	?	camera	-	pointers at 00789600; at least 44
+FollowCamera_t	-	1A0C	camera	-	static 789808; ctor writes to 1A08, next global 78B214
+CameraPreset_t	-	28	camera	-	entry stride 28, name first; array pointer 789808
+CameraVecPair_t	-	30	camera	-	new[] stride in 5CB270
+FlagSet20_t	-	50	gamestate	-	bit set accessors
+ScriptProgram_t	-	60	script	-	list head 0078D6E8
+ScriptTarget_t	-	44	script	-	at ScriptProgram_t+14; next field at 58
+ScriptSymbol_t	-	48	script	-	array stride
+CScriptVM	-	4B8	script	-	script virtual machine
+CPtrArray_t	-	10	containers	-	RTTI template CPtrArray; 16-bit count
+JitterEffect_t	-	1C	fx	-	entity ghost effect; constructor writes to 18
+VisiblePortal_t	-	E0	render	-	16 at 78C740; ViewFrustum_t at 48
+BspTriangleCheck_t	-	1464	collision	-	static 78B2B8; three Vec4[100] end at 1464
+QueuedCorona_t	-	24	fx	-	32 entries at 75B938 area
+PathEntry_t	-	C	file	-	table 6A2A48: slot, alternate, default
+SecuromVmSlot_t	-	40	crypto	-	16 slots; lock at 0, saved word 4
+BodyStateInfo_t	-	18	-	-	
+DamageAnimInfo_t	-	8	-	-	
+OrientedBox_t	-	24	-	-	
+MaterialTextures_t	-	8	-	-	
+FxItemList_t	-	C	-	-	
+QuatSlerpState	-	C	-	-	
+cAI_LeaderEnemyPair_t	-	8	-	-	
+ApproachLimits	-	C	-	-	
+WordSpan_t	-	C	-	-	
+FontGlyph_t	-	18	-	-	

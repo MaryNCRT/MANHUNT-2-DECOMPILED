@@ -2,7 +2,53 @@
 
 Project state. Written so anyone can pick this up with no prior context.
 
-**Last update:** 2026-10-31
+**Last update:** 2026-12-23
+
+**2026-12-23, the big decompile:** the whole program was mapped and rewritten in waves. How it works, in order:
+
+1. `tools/autooracle/analyze.py` reads facts about every function from the exe. The 15,886 tracked
+   game entries are really about **11,900 functions**: 2,082 entries are only jumps to a function
+   SecuROM moved, and 1,974 are pieces it cut out of one. Tracker counts include those entries, which
+   take the status of the function they belong to.
+2. Twenty address ranges were read and named, each checked by a second reader:
+   `decomp/types/{names,classes,fields}.tsv`. `gentypes.py` turns them into
+   `decomp/include/mh2/classes/`. Nobody edits those headers by hand; new facts go in as proposals
+   (`proposals.py`).
+3. `lift.py` writes the straight-line functions mechanically (`decomp/small/`). Everything else is
+   written by hand from packs (`pack.py`), one file per pack, and then checked against the assembly by
+   a separate reviewer. Format: `docs/WRITING-FUNCTIONS.md`.
+4. The automatic oracle (`docs/AUTO-ORACLE.md`) runs both versions side by side. `integrate.py`
+   marks a function `verified` only if it passed in exactly the file as it is now. Evidence:
+   `decomp/oracle-results.tsv`. Functions that differ go back for repair.
+
+`verified` here means tested one function at a time in an emulator with made-up inputs. Nothing has
+been linked into a running game yet.
+
+**State on 2026-12-23, real functions only:** 11,895 in total.
+
+| Group | Functions | Meaning |
+|---|---|---|
+| Verified | 3,426 | passed the current oracle with the file exactly as it is now |
+| Unverified, last test passed | 6,963 | the file changed after the test (renaming, repairs), so it needs a retest |
+| Unverified, tested too little | 914 | no difference seen, but too few cases or blocks reached |
+| Unverified, last test differed | 519 | includes functions repaired since, and known limits of the test |
+| Unverified, other | 73 | signature, return-type or test errors, first-stage files, and one still to write (`0040CBE3`, part of the DXUT window procedure `0040C290`) |
+
+`decomp/functions.tsv` holds the status per function, `decomp/oracle-results.tsv` the last result.
+All 541 files with `@fn` functions compile for 32- and 64-bit; 9 functions declared `void` have a caller that seems to
+read `eax`. No function is half-written, so there is no separate branch for unfinished work.
+
+**Next, in this order:**
+
+1. Fix the oracle first: a global that a "wild" case filled but the function only read is not reset before the next
+   case (false differences, e.g. `004BDED0`, `005C3060`); clang keeps `float` locals unrounded on the FPU stack.
+   Rerun the planted errors after each change.
+2. Retest all 541 files with `oracle.py`, then `integrate.py`. This alone should settle most of the 6,963.
+3. Repair what still differs, most differences first: ai (89), sound (45), collision (39), containers (39), fx (39),
+   lib_other (35), ped (26), render (23), hud (22), animation (21), frontend (21).
+4. Reach more blocks in functions tested too little: ai (215), containers (74), lib_other (72), fx (57), entity (54),
+   animation (53), ped (52), weapons (43), sound (42), player (36).
+5. Then link: 38 called functions, mostly C runtime, have no body under `decomp/` yet.
 
 ---
 
@@ -26,9 +72,9 @@ Project state. Written so anyone can pick this up with no prior context.
 <!-- progress:start -->
 | Metric (measured by `tools/tracking.py`) | Progress | % | Count |
 |---|---|---|---|
-| Game code decompiled to readable C/C++ (by bytes) | `░░░░░░░░░░░░░░░░░░░░` | **0.16 %** | 28 of 16,234 functions |
-| Game code verified against the original (by bytes) | `░░░░░░░░░░░░░░░░░░░░` | **0.04 %** | 11 functions |
-| Game functions with a confirmed name | `░░░░░░░░░░░░░░░░░░░░` | 0.23 % | 38 of 16,234 |
+| Game code decompiled to readable C/C++ (by bytes) | `███████████████████▉` | **99.9 %** | 15822 of 15,886 functions |
+| Game code verified against the original (by bytes) | `█████▏░░░░░░░░░░░░░░` | **26.1 %** | 4735 functions |
+| Game functions with a confirmed name | `███████████████████▍` | 97.1 % | 15419 of 15,886 |
 | DXUT functions replaced by the port | `░░░░░░░░░░░░░░░░░░░░` | 0.00 % | 0 of 20 identified |
 
 Functions in the executable: 16,720. CRT, DXUT, import thunks and exception funclets are not part of the game-code total.
@@ -40,14 +86,14 @@ Functions in the executable: 16,720. CRT, DXUT, import thunks and exception func
 | # | Phase | Progress | % | M/E | Basis |
 |---|---|---|---|---|---|
 | 0 | Binary analysis and mapping | `██████░░░░░░░░░░░░░░` | 30.0 % | E | headers, imports, DRM layout, full boot path (WinMain, DXUT, game init, CApp), file system and path table mapped; most subsystems not mapped |
-| 1 | Function inventory and library identification | `███████░░░░░░░░░░░░░` | 35.0 % | E | inventory cross-checked with BinViz (+1,313 functions in two rounds); 296 CRT (FID), 20 DXUT and 8 zlib identified; other static libraries not separated |
-| 2 | Subsystem map (strings, vtables, RTTI) | `█▊░░░░░░░░░░░░░░░░░░` | 9.00 % | E | boot, game object, audio, options, saves, CApp, text scripts, file path table, file classes and .glg reader located |
+| 1 | Function inventory and library identification | `██████████████░░░░░░` | 70.0 % | E | SecuROM stubs and pieces folded into their functions; 585 C runtime and 121 exception entries identified; DXUT, CRI, zlib and RenderWare-style code named in the map |
+| 2 | Subsystem map (strings, vtables, RTTI) | `███████████████░░░░░` | 75.0 % | E | every function assigned to one of 33 modules; about 11,000 of 11,900 named, 739 classes and 5,700 fields recovered, each range checked by a second reader |
 | 3 | Catalog of original limits (docs/LIMITS.md) | `█▏░░░░░░░░░░░░░░░░░░` | 6.00 % | E | 4 limits, 1 bug and 5 fixed buffers found so far |
 | 4 | Build skeleton x86 + x64 (CMake), boot with stubs | `░░░░░░░░░░░░░░░░░░░░` | 0.00 % | E | not started |
 | 5 | Game data setup from installed folder or ISO | `░░░░░░░░░░░░░░░░░░░░` | 0.00 % | E | not started |
-| 6 | Differential test harness (the oracle) | `███████████░░░░░░░░░` | 55.0 % | E | loader, import traps, runner, live-input rule, thiscall calls, callee stubs and fake vtables work; 11 functions verified; generic side-effect diff missing |
-| 7 | Decompilation: game code readable | `░░░░░░░░░░░░░░░░░░░░` | 0.16 % | M | measured by bytes of game code |
-| 8 | Decompilation: game code verified | `░░░░░░░░░░░░░░░░░░░░` | 0.04 % | M | measured by bytes of game code |
+| 6 | Differential test harness (the oracle) | `█████████████████░░░` | 85.0 % | E | automatic oracle needs no hand-written test: runs both versions from the same random state; float tolerance and unreachable inputs are its known gaps |
+| 7 | Decompilation: game code readable | `███████████████████▉` | 99.9 % | M | measured by bytes of game code |
+| 8 | Decompilation: game code verified | `█████▏░░░░░░░░░░░░░░` | 26.1 % | M | measured by bytes of game code |
 | 9 | Original mod support (docs/MODS.md) | `█▏░░░░░░░░░░░░░░░░░░` | 6.00 % | E | plan written; 1 of 18 plugin features located; file hook point and plain-text fallback found; nothing implemented |
 | 10 | Improvements: widescreen, FPS, XInput, modern renderer | `░░░░░░░░░░░░░░░░░░░░` | 0.00 % | E | not started |
 
